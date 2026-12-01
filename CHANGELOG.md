@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4
+
+- Works when run as a different administrator account than the signed-in user: per-user tweaks target the signed-in user, tick boxes work again, and the wallpaper helper runs as that user.
+- If the signed-in user's settings can't be found, tweaks say so plainly.
+
 ## 1.0.3
 
 - Fixed animated wallpapers that disappeared after switching scenes. Switching now changes the scene in place, and the helper never stops itself by mistake.
