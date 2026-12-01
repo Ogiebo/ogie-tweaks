@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.2
+
+- Everything is free: every tweak is unlocked, with no Pro and no keys.
+- Smaller, cleaner tick boxes and switches.
+- 17 new tweaks:
+  - Gaming: fullscreen optimizations off, game priority, system responsiveness, Game Bar controller button and tips off.
+  - Privacy: app launch tracking, online speech, inking and typing data, the language list for websites, and lock screen tips.
+  - Customize: seconds on the clock, End task on the taskbar, never combine taskbar buttons, more pins on Start, File Explorer opens to This PC, compact view, and the full path in the title bar.
+
 ## 1.0.1
 
 - New Updates tab: see your version, the newest version and what changed, check for updates, and open the releases page.
