@@ -33,7 +33,6 @@ Every tweak is free.
 ## Safety
 
 - The first time you apply something, Ogie Tweaks offers to make a Windows restore point.
-- Undo is never locked behind Pro.
 - Use **Undo everything** before you delete Ogie Tweaks.
 
 See [CHANGELOG.md](CHANGELOG.md) for what changed in each version.
