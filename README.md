@@ -28,7 +28,7 @@ Ogie Tweaks isn't signed with a code-signing certificate, so Windows SmartScreen
   - desktop options.
 - Presets (Safe, Balanced, Competitive), a restore point button, Undo for each tweak, and Undo everything.
 
-Some tweaks need a Pro key.
+Every tweak is free.
 
 ## Safety
 
