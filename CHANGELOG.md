@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+- New Updates tab: see your version, the newest version and what changed, check for updates, and open the releases page.
+- Built-in animated wallpapers: Black hole, Galaxy and Warp join Aurora and Waves. Pick one from the live previews on the Customize tab. They pause while a game is fullscreen.
+- The no-admin test app can now update itself from these releases too.
+
 ## 1.0.0
 
 First public release.
