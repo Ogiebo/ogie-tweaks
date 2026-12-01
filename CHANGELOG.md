@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.3
+
+- Fixed animated wallpapers that disappeared after switching scenes. Switching now changes the scene in place, and the helper never stops itself by mistake.
+- The wallpaper helper keeps a small log (helper.log in its folder), so any problem on a PC can be traced.
+- Better placement behind the desktop icons on newer Windows 11 builds.
+
 ## 1.0.2
 
 - Everything is free: every tweak is unlocked, with no Pro and no keys.
