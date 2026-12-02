@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.6
+
+- Smaller section tabs at the top of the tweak lists.
+
 ## 1.0.5
 
 - Install once: one administrator prompt at install, none after. A small Windows service does the changes that need administrator rights; the app runs as you.
