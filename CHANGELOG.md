@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.10
+
+- Animated wallpapers now really show on Windows 11 24H2 and later (the 1.0.9 fix didn't work).
+- Fixed the wallpaper pausing right away and never starting again on some PCs.
+
 ## 1.0.9
 
 - Fixed animated wallpapers not showing on Windows 11 24H2 and later.
