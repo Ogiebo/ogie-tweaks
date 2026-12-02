@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.8
+
+- Fixes Windows Defender wrongly flagging the wallpaper helper. The helper is now part of OgieTweaks.exe instead of a separate file. The service is part of OgieTweaks.exe too, so no exe is hidden inside another.
+
 ## 1.0.7
 
 - Fixed 1.0.5 and 1.0.6 not starting ("side-by-side configuration is incorrect"): a broken comment in the app manifest.
