@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.1.0
+
+- New: Startup apps, a list of the programs that start with Windows, with on/off switches.
+- Pro is back. Every current tweak stays free; Pro extras come in the next updates.
+- Retired two tweaks that did nothing for games; clearer warnings on two others; preset clean-up.
+- Fortnite: NVIDIA Reflex On + Boost (BETA); FPS cap "Just under your monitor".
+
 ## 1.0.10
 
 - Animated wallpapers now really show on Windows 11 24H2 and later (the 1.0.9 fix didn't work).
