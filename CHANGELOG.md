@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.9
+
+- Fixed animated wallpapers not showing on Windows 11 24H2 and later.
+
 ## 1.0.8
 
 - Fixes Windows Defender wrongly flagging the wallpaper helper. The helper is now part of OgieTweaks.exe instead of a separate file. The service is part of OgieTweaks.exe too, so no exe is hidden inside another.
