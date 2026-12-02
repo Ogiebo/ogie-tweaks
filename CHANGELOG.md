@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7
+
+- Fixed 1.0.5 and 1.0.6 not starting ("side-by-side configuration is incorrect"): a broken comment in the app manifest.
+
 ## 1.0.6
 
 - Smaller section tabs at the top of the tweak lists.
