@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.5
+
+- Install once: one administrator prompt at install, none after. A small Windows service does the changes that need administrator rights; the app runs as you.
+- Remove from Apps & features or About, with a choice to undo your tweaks first.
+- Not installed, the app opens with no prompt; system settings say to install first.
+- Updates to an installed copy need no prompt.
+
 ## 1.0.4
 
 - Works when run as a different administrator account than the signed-in user: per-user tweaks target the signed-in user, tick boxes work again, and the wallpaper helper runs as that user.
