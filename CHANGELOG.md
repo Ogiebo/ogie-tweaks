@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- Pro: "Keep my tweaks after Windows updates" puts back tweaks a Windows update undid, then tells you which.
+- Pro: Game booster, best power plan and background apps in Efficiency mode while Fortnite or a game you add runs; all put back after.
+- Every tweak, Undo, Reset and restore point stays free.
+
 ## 1.1.0
 
 - New: Startup apps, a list of the programs that start with Windows, with on/off switches.
