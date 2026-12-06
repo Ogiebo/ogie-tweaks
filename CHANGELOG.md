@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.3.0
+
+- Pro: the Network tab. Live ping to Fortnite and your router, a Fortnite region test, and a DNS test with one-click switch and restore.
+- Faster DNS can make lookups quicker (logging in, finding a match). It doesn't change your in-game ping.
+- Every tweak stays free.
+
 ## 1.2.0
 
 - Pro: "Keep my tweaks after Windows updates" puts back tweaks a Windows update undid, then tells you which.
